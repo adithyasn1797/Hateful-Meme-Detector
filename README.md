@@ -1,5 +1,5 @@
 # Hateful-Meme-Detector
-A RAG model using LangChain to detect whether a meme is hateful or not
+A LangChain concept to detect whether a meme is hateful or not
 
 ## Setup
 1. Clone the repository
